@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M10 UK Phone Store</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="app" class="hidden">
+  <main class="shell">
+    <header class="topbar">
+      <div class="identity"><div class="mark">M10</div><div><strong id="brandName">M10 UK Phone Store</strong><small id="brandStudio">M10 DEVELOPMENT</small></div></div>
+      <div class="top-actions"><span class="status"><i></i> STORE OPEN</span><button id="close" aria-label="Close store">×</button></div>
+    </header>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">WELCOME TO M10</span><h1>Better tech.<br><em>Better connected.</em></h1><p id="tagline">Your next connection starts here.</p></div>
+      <div class="hero-art"><div class="phone phone-back"></div><div class="phone phone-front"><b></b><i></i></div><span class="hero-orbit"></span></div>
+      <div class="hero-foot"><span>PHONES</span><b>•</b><span>ACCESSORIES</span><b>•</b><span>EVERYDAY ESSENTIALS</span></div>
+    </section>
+    <section class="shop-area">
+      <div class="catalog">
+        <div class="section-heading"><div><span class="eyebrow red">THE M10 COLLECTION</span><h2>Shop products</h2></div><span id="productCount" class="muted"></span></div>
+        <div class="tools"><label class="search">⌕ <input id="search" placeholder="Search phones and accessories..."></label><div id="categories" class="categories"></div></div>
+        <div id="products" class="products"></div>
+      </div>
+      <aside class="basket">
+        <div class="basket-head"><div><span class="eyebrow red">YOUR ORDER</span><h2>Shopping bag</h2></div><span class="bag-count" id="bagCount">0</span></div>
+        <div id="cart" class="cart"><div class="empty-icon">＋</div><strong>Your bag is empty</strong><p>Add a product to get started.</p></div>
+        <div class="summary"><div><span>Subtotal</span><b id="subtotal">£0</b></div><div class="discount-row" id="discountRow"><span>Offer saving</span><b id="saving">−£0</b></div><div class="grand"><span>Total</span><strong id="total">£0</strong></div><small>Choose your payment method</small><div class="payments"><button data-payment="cash">Cash <span>›</span></button><button data-payment="bank">Bank <span>›</span></button></div></div>
+      </aside>
+    </section>
+    <footer><span>M10 DEVELOPMENT</span><span>MADE FOR YOUR ROLEPLAY COMMUNITY</span><span>V2.0.0</span></footer>
+    <div id="toast" class="toast"></div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>

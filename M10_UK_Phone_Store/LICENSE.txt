@@ -1,0 +1,9 @@
+M10 UK PHONE STORE — LICENSE NOTICE
+
+Copyright (c) M10 Development.
+
+This package is provided to the purchaser for use on their own FiveM server(s), subject to the license terms displayed on the associated Tebex product page.
+
+Unless expressly permitted by the Tebex product license, redistribution, resale, re-uploading, sublicensing, or sharing the original resource files is not permitted.
+
+The purchaser is responsible for configuring and testing framework and inventory integrations on their server.
